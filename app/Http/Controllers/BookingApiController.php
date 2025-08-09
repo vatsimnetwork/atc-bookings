@@ -35,7 +35,7 @@ class BookingApiController extends Controller
         }
 
         $this->custom_rules = [
-            'callsign' => 'required|alpha_dash|ends_with:_DEL,_GND,_TWR,_APP,_DEP,_CTR,_FSS',
+            'callsign' => 'required|alpha_dash|ends_with:_DEL,_GND,_TWR,_APP,_DEP,_CTR,_FSS,_RMP,_RDO,_TMU,_FMP',
             'cid' => 'required|numeric',
             'start' => 'required|date_format:Y-m-d H:i:s',
             'end' => 'required|date_format:Y-m-d H:i:s|after:start',
@@ -45,7 +45,7 @@ class BookingApiController extends Controller
         ];
 
         $this->custom_rules_update = [
-            'callsign' => 'alpha_dash|ends_with:_DEL,_GND,_TWR,_APP,_DEP,_CTR,_FSS',
+            'callsign' => 'alpha_dash|ends_with:_DEL,_GND,_TWR,_APP,_DEP,_CTR,_FSS,_RMP,_RDO,_TMU,_FMP',
             'cid' => 'numeric',
             'start' => 'required_with:end|date_format:Y-m-d H:i:s',
             'end' => 'required_with:start|date_format:Y-m-d H:i:s|after:start',
