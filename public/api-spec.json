@@ -135,7 +135,7 @@
                             "booking",
                             "event",
                             "exam",
-                            "mentoring"
+                            "training"
                         ]
                     },
                     "start": {
@@ -254,7 +254,7 @@
                                 "booking",
                                 "event",
                                 "exam",
-                                "mentoring"
+                                "training"
                             ]
                         },
                         "description": "Type of booking",
