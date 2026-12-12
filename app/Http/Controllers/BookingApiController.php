@@ -123,8 +123,8 @@ class BookingApiController extends Controller
             });
         }
 
-        if($request->has('type')) {
-            $query = $query->where('api_key_id', $request->user->id);
+        if ($request->has('type')) {
+            $query = $query->where('type', $request->get('type'));
         }
 
         if($request->has('sort')) {
